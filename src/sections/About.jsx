@@ -40,12 +40,10 @@ const About = () => {
 
   return (
     <section id="about" className="mesh-alt dark:mesh-alt relative py-28 overflow-hidden">
-      {/* Bg orbs */}
       <div className="orb orb-2 w-[350px] h-[350px] bg-[rgba(224,123,57,0.10)] top-0 right-0 pointer-events-none" />
       <div className="orb orb-3 w-[250px] h-[250px] bg-[rgba(244,164,96,0.08)] bottom-0 left-0 pointer-events-none" />
 
       <div className="relative z-10 max-w-6xl mx-auto px-6">
-        {/* Heading */}
         <div className="reveal text-center mb-20">
           <div className="section-label justify-center">About Me</div>
           <h2 className="font-['Playfair_Display'] text-4xl md:text-5xl font-bold text-[#1C1917] dark:text-white">
@@ -54,7 +52,6 @@ const About = () => {
         </div>
 
         <div className="grid md:grid-cols-2 gap-14 items-start">
-          {/* Bio */}
           <div className="reveal-left space-y-5">
             {bioParagraphs.map((para, i) => (
               <p key={i} className="font-['DM_Sans'] text-[#78716C] dark:text-[#A8A29E] leading-relaxed text-base">
@@ -72,7 +69,6 @@ const About = () => {
             </div>
           </div>
 
-          {/* Stats + highlight */}
           <div className="reveal-right space-y-4">
             <div className="grid grid-cols-2 gap-4">
               {stats.map(({ value, suffix, label }, i) => (
@@ -85,7 +81,6 @@ const About = () => {
               ))}
             </div>
 
-            {/* Amazon highlight */}
             <div className="glass-card p-5" style={{borderLeft:'4px solid var(--accent)'}}>
               <p className="font-['JetBrains_Mono'] text-xs text-[var(--accent)] uppercase tracking-wider mb-1">Previously</p>
               <p className="font-['DM_Sans'] font-semibold text-[#1C1917] dark:text-white text-base">Technical Associate @ Amazon</p>
@@ -94,7 +89,6 @@ const About = () => {
               </p>
             </div>
 
-            {/* Currently studying */}
             <div className="glass-card p-5 flex items-center gap-4">
               <div className="w-12 h-12 rounded-2xl flex items-center justify-center text-2xl flex-shrink-0"
                 style={{background:'linear-gradient(135deg,rgba(224,123,57,0.2),rgba(244,164,96,0.1))'}}>🎓</div>

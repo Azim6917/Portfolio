@@ -1,5 +1,4 @@
-import React, { useEffect, useRef } from 'react';
-// import { Analytics } from "@vercel/analytics/next"
+import React, { useEffect } from 'react';
 import { ThemeProvider } from './context/ThemeContext';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
@@ -38,32 +37,30 @@ const ScrollEffects = () => {
       raf = requestAnimationFrame(animateCursor);
     };
 
-    // ── Reveal observer that re-scans every 300ms for late-rendered elements ──
     const observed = new WeakSet();
 
     const observer = new IntersectionObserver(
-  (entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        setTimeout(() => {
-          entry.target.classList.add('revealed');
-        }, 30);
-      } else {
-        // Remove class when element leaves viewport so it re-animates on scroll back
-        entry.target.classList.remove('revealed');
-      }
-    });
-  },
-  { threshold: 0.08, rootMargin: '0px 0px -40px 0px' }
-);
-    const scanAndObserve = () => {
-  const els = document.querySelectorAll(
-    '.reveal, .reveal-left, .reveal-right, .reveal-scale'
-  );
-  els.forEach((el) => observer.observe(el));
-};
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            setTimeout(() => {
+              entry.target.classList.add('revealed');
+            }, 30);
+          } else {
+            entry.target.classList.remove('revealed');
+          }
+        });
+      },
+      { threshold: 0.08, rootMargin: '0px 0px -40px 0px' }
+    );
 
-    // Initial scan + periodic rescan
+    const scanAndObserve = () => {
+      const els = document.querySelectorAll(
+        '.reveal, .reveal-left, .reveal-right, .reveal-scale'
+      );
+      els.forEach((el) => observer.observe(el));
+    };
+
     scanAndObserve();
     const interval = setInterval(scanAndObserve, 300);
 

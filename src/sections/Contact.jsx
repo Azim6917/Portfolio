@@ -51,7 +51,6 @@ const Contact = () => {
         </div>
 
         <div className="grid md:grid-cols-5 gap-10">
-          {/* Left — 2 cols */}
           <div className="md:col-span-2 space-y-4 reveal-left">
             {contactLinks.map(({ href, label, value, emoji, note }) => (
               <a key={label} href={href} target={href.startsWith('http') ? '_blank' : undefined} rel="noreferrer"
@@ -71,7 +70,6 @@ const Contact = () => {
               </a>
             ))}
 
-            {/* Availability */}
             <div className="glass-card p-5 flex items-center gap-4" style={{borderLeft:'4px solid #4ade80'}}>
               <span className="relative flex h-3 w-3 flex-shrink-0">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
@@ -84,7 +82,6 @@ const Contact = () => {
             </div>
           </div>
 
-          {/* Right — form 3 cols */}
           <form onSubmit={onSubmit} className="md:col-span-3 glass-card p-8 space-y-5 reveal-right">
             <div className="grid sm:grid-cols-2 gap-4">
               <div>

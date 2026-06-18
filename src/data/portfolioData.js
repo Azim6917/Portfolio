@@ -1,10 +1,5 @@
-// ============================================================
-//  PORTFOLIO DATA — Edit this file to update your portfolio
-// ============================================================
-
 export const personalInfo = {
   name: 'Azim Sarwad',
-  // Roles shown in the animated typewriter on the hero
   roles: [
     'Full Stack Developer',
     'Cloud Engineer',
@@ -24,14 +19,6 @@ export const personalInfo = {
   Actively seeking opportunities to grow as a Cloud/DevOps Engineer and contribute to
   impactful technical projects.`,
 
-  // ──────────────────────────────────────────────────────────
-  //  PROFILE PHOTO
-  //  Replace the empty string with the path to your photo.
-  //  Examples:
-  //    Local file:  '/images/profile.jpg'   (put it in /public/images/)
-  //    External URL: 'https://example.com/your-photo.jpg'
-  //  Leave as empty string ('') to show the initials placeholder.
-  // ──────────────────────────────────────────────────────────
   photo: '/images/azim_photo.jpeg',
 
   email: 'sarwadazim786@gmail.com',
@@ -39,9 +26,6 @@ export const personalInfo = {
   linkedin: 'https://www.linkedin.com/in/azimsarwad',
 };
 
-// ──────────────────────────────────────────────────────────────
-//  SKILLS
-// ──────────────────────────────────────────────────────────────
 export const skills = [
   {
     category: 'Cloud & DevOps',
@@ -66,9 +50,6 @@ export const skills = [
   },
 ];
 
-// ──────────────────────────────────────────────────────────────
-//  PROJECTS
-// ──────────────────────────────────────────────────────────────
 export const projects = [
   {
     title: 'GearUp',
@@ -87,37 +68,23 @@ export const projects = [
     featured: true,
   },
   {
-  title: 'BrainNex',
-  subtitle: 'AI-Powered Learning Platform',
-  description:
-    'BrainNex is an intelligent learning platform that leverages AI to deliver personalized education experiences. Designed to make learning smarter, faster, and more engaging for students and self-learners alike.',
-  features: [
-    'AI-powered personalization',
-    'Interactive learning modules',
-    'Modern responsive UI',
-    'Deployed on Vercel',
-  ],
-  tech: ['React.js', 'Tailwind CSS', 'JavaScript', 'AI Integration', 'Vercel'],
-  liveUrl: 'https://www.brainnex.app/',
-  githubUrl: 'https://github.com/Azim6917/BrainNex',
-  featured: true,
-},
-  // ── Add more projects below ──
-  // {
-  //   title: 'Project Name',
-  //   subtitle: 'Short subtitle',
-  //   description: 'What it does...',
-  //   features: ['Feature 1', 'Feature 2'],
-  //   tech: ['AWS', 'Python', 'Docker'],
-  //   liveUrl: '',
-  //   githubUrl: '',
-  //   featured: false,
-  // },
+    title: 'BrainNex',
+    subtitle: 'AI-Powered Learning Platform',
+    description:
+      'BrainNex is an intelligent learning platform that leverages AI to deliver personalized education experiences. Designed to make learning smarter, faster, and more engaging for students and self-learners alike.',
+    features: [
+      'AI-powered personalization',
+      'Interactive learning modules',
+      'Modern responsive UI',
+      'Deployed on Vercel',
+    ],
+    tech: ['React.js', 'Tailwind CSS', 'JavaScript', 'AI Integration', 'Vercel'],
+    liveUrl: 'https://www.brainnex.app/',
+    githubUrl: 'https://github.com/Azim6917/BrainNex',
+    featured: true,
+  },
 ];
 
-// ──────────────────────────────────────────────────────────────
-//  CERTIFICATIONS
-// ──────────────────────────────────────────────────────────────
 export const certifications = [
   {
     title: 'AWS Certified Cloud Practitioner',
@@ -143,5 +110,4 @@ export const certifications = [
     credlyUrl: 'https://certificate.givemycertificate.com/c/f65c5360-8ec4-407b-bc88-cf5ea2415a0c',
     color: 'from-blue-400 to-indigo-500',
   },
-  // ── Add more certifications below ──
 ];

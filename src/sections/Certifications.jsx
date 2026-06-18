@@ -26,10 +26,8 @@ const Certifications = () => (
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {certifications.map((cert, i) => (
           <div key={cert.title} className={`reveal-scale glass-card cert-glow p-7 flex flex-col delay-${i + 1} group`}>
-            {/* Gradient top bar */}
             <div className={`h-1 rounded-full bg-gradient-to-r ${cert.color} mb-6 group-hover:h-1.5 transition-all duration-300`} />
 
-            {/* Icon circle */}
             <div className={`w-16 h-16 rounded-2xl bg-gradient-to-br ${cert.color} flex items-center justify-center text-3xl mb-5 group-hover:scale-110 transition-transform duration-300`}
               style={{boxShadow:'0 8px 24px rgba(224,123,57,0.2)'}}>
               {iconMap[cert.title] || '🏅'}
@@ -66,7 +64,6 @@ const Certifications = () => (
         ))}
       </div>
 
-      {/* Bottom banner */}
       <div className="reveal mt-14 glass-card p-8 flex flex-col md:flex-row items-center justify-between gap-6">
         <div>
           <p className="font-['Playfair_Display'] text-xl font-bold text-[#1C1917] dark:text-white mb-1">

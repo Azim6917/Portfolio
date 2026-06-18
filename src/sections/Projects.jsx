@@ -19,7 +19,6 @@ const Projects = () => (
       <div className={`grid gap-8 ${projects.length === 1 ? 'max-w-2xl mx-auto' : 'md:grid-cols-2'}`}>
         {projects.map((project, i) => (
           <div key={project.title} className={`reveal glass-card p-7 flex flex-col delay-${i + 1}`}>
-            {/* Top bar */}
             <div className="flex items-center justify-between mb-5">
               <div className="flex gap-1.5">
                 <span className="w-3 h-3 rounded-full bg-red-400/70" />
@@ -34,7 +33,6 @@ const Projects = () => (
               )}
             </div>
 
-            {/* Title */}
             <h3 className="font-['Playfair_Display'] text-2xl font-bold text-[#1C1917] dark:text-white mb-1 group-hover:text-[var(--accent)] transition-colors">
               {project.title}
             </h3>

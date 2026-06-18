@@ -66,9 +66,7 @@ const Skills = () => {
         </div>
 
         <div className="grid lg:grid-cols-2 gap-12">
-          {/* Left — category tabs + pills */}
           <div className="reveal-left">
-            {/* Tab buttons */}
             <div className="flex flex-wrap gap-2 mb-6">
               {skills.map(({ category }, i) => (
                 <button key={category} onClick={() => setActive(i)}
@@ -81,7 +79,6 @@ const Skills = () => {
               ))}
             </div>
 
-            {/* Active category pills */}
             <div className="glass-card p-6 min-h-[220px]">
               <div className="flex items-center gap-3 mb-5">
                 <span className="text-3xl">{iconMap[skills[active].category] || '⚡'}</span>
@@ -97,7 +94,6 @@ const Skills = () => {
               </div>
             </div>
 
-            {/* All skills mini cloud */}
             <div className="mt-4 glass-card p-4">
               <p className="font-['JetBrains_Mono'] text-xs text-[var(--accent)] mb-3 uppercase tracking-wider">All Technologies</p>
               <div className="flex flex-wrap gap-1.5">
@@ -111,7 +107,6 @@ const Skills = () => {
             </div>
           </div>
 
-          {/* Right — progress bars */}
           <div className="reveal-right">
             <div className="glass-card p-7">
               <h3 className="font-['Playfair_Display'] text-xl font-bold text-[#1C1917] dark:text-white mb-7">
@@ -124,7 +119,6 @@ const Skills = () => {
               </div>
             </div>
 
-            {/* Currently learning */}
             <div className="glass-card p-5 mt-4 flex items-center gap-4">
               <div className="w-10 h-10 rounded-xl flex items-center justify-center text-xl flex-shrink-0"
                 style={{background:'rgba(224,123,57,0.12)'}}>📚</div>
