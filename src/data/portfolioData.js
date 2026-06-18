@@ -98,7 +98,7 @@ export const projects = [
     'Deployed on Vercel',
   ],
   tech: ['React.js', 'Tailwind CSS', 'JavaScript', 'AI Integration', 'Vercel'],
-  liveUrl: 'https://brain-nex-ten.vercel.app/',
+  liveUrl: 'https://www.brainnex.app/',
   githubUrl: 'https://github.com/Azim6917/BrainNex',
   featured: true,
 },
