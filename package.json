@@ -2,6 +2,7 @@
   "name": "azim-sarwad-portfolio",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
   "engines": {
     "node": "24.x"
   },
@@ -28,7 +29,7 @@
     "start": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "test": "vitest"
+    "test": "node --test"
   },
   "eslintConfig": {
     "extends": [

@@ -1,5 +1,6 @@
 {
   "buildCommand": "vite build",
   "outputDirectory": "build",
-  "framework": "vite"
+  "framework": "vite",
+  "rewrites": [{ "source": "/projects/:slug", "destination": "/index.html" }]
 }

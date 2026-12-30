@@ -1,0 +1,42 @@
+.certifications { border-top: 1px solid var(--rule); padding-bottom: clamp(30px, 4vw, 60px); }
+.certifications .section-heading { padding-block: clamp(56px, 7vw, 100px) 0; }
+.credential-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+  gap: clamp(24px, 6vw, 95px);
+  align-items: center;
+  padding-block: clamp(30px, 4vw, 60px);
+}
+.credential-row + .credential-row { border-top: 1px solid var(--fine); }
+.credential-copy .eyebrow { color: var(--blue-dark); }
+.credential-copy h3 {
+  font: 400 clamp(2.7rem, 4.7vw, 4.85rem)/1 var(--serif);
+  letter-spacing: -.02em;
+  text-wrap: balance;
+  margin: 14px 0 16px;
+}
+.credential-copy p:not(.eyebrow) { max-width: 57ch; line-height: 1.7; }
+.credential-copy a { margin-top: 10px; }
+.credential-copy a:hover svg { transform: translate(2px, -2px); }
+.credential-art { color: var(--blue); width: min(100%, 480px); margin-inline: auto; }
+.credential-art svg { display: block; width: 100%; overflow: visible; }
+.credential-art text { fill: currentColor; stroke: none; text-anchor: middle; }
+.certificate-script { font-family: var(--serif); }
+@media (prefers-reduced-motion: no-preference) {
+  .credential-art .pen-stroke {
+    stroke-dasharray: 1;
+    animation: write-ink var(--duration) var(--start) ease-in-out both;
+  }
+  .credential-art .impression { animation: print-ink .44s var(--start) ease-out both; }
+  .credential-art:not([data-reveal="drawn"]) :is(.pen-stroke, .impression) { animation-play-state: paused; }
+  @keyframes write-ink { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  @keyframes print-ink { from { opacity: 0; } to { opacity: 1; } }
+}
+@media (max-width: 730px) {
+  .credential-row { grid-template-columns: minmax(0, 1fr); gap: 14px; padding-block: 32px; }
+  .credential-art { grid-row: 1; width: min(100%, 340px); }
+  .credential-copy h3 { font-size: clamp(2.35rem, 9vw, 3.1rem); margin-block: 10px 12px; }
+  .credential-copy p:not(.eyebrow) { font-size: .95rem; }
+  .credential-copy .eyebrow { font-size: .65rem; letter-spacing: .09em; }
+  .credential-copy a { margin-top: 5px; }
+}
